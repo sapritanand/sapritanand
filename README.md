@@ -1,55 +1,50 @@
 # hi, saprit here
 
-been here for a while, building things with AI
-
 ## about
 
-machine learning engineer. building intelligent systems.
+ai engineer. building llm-powered systems that run in production.
 
-i like mathematics and deep learning. they make a dent in the universe.
+i work on agentic workflows, rag pipelines and the python backends around them.
 
-i write code and train models that actually work.
-
-currently exploring multi-agent systems, LLMs, and quantitative analysis.
+currently at west ai solutions. previously corelayerlink.
 
 ---
 
 ## what i'm working with
 
 **ai & machine learning**  
-python, tensorflow, pytorch, scikit-learn, keras, hugging face, langchain, openai
+python, pytorch, hugging face, langgraph, langchain, ollama, faiss, chromadb, openai / anthropic / gemini apis
 
-**data & analytics**  
-numpy, pandas, sql, jupyter, power bi, tableau
+**backend & data**  
+fastapi, flask, node.js, postgresql, redis, sql, rest apis, oauth 2.0
 
 **tools & deployment**  
-git, docker, heroku, vs code, ollama, crewai
+git, docker, ci/cd, aws, azure, n8n
+
+---
+
+## selected projects
+
+- **omni-graph**: hybrid rag with bm25, faiss and a neo4j knowledge graph
+- **leadgenius**: agentic lead-generation api with langchain, ollama and pydantic
+- **reddit-post-summary-engine**: abstractive summarization of reddit threads with fine-tuned transformers
 
 ---
 
 ## current focus
 
 **building**
-- rag systems & vector databases
-- multi-agent ai architectures
-- llm-powered applications
-- agent-to-agent communication networks
+- production llm systems: evaluation, observability, reliability
+- agentic workflows with langgraph
+- rag systems and vector search
 
 **learning**
-- quantitative finance & trading strategies
+- go
+- system design
 - mcp (model context protocol)
-- advanced deep learning architectures
-- mlops & production ml systems
-
----
-
 
 ---
 
 ## connect
 
-[twitter](https://twitter.com/sapritanand) • [linkedin](https://linkedin.com/in/saprit%20anand) • [kaggle](https://kaggle.com/saprit) • [leetcode](https://leetcode.com/sapritanand) • [email](mailto:sapritanandjai@gmail.com)
-
----
-
-
+[linkedin](https://www.linkedin.com/in/saprit-anand-9a3a5922a/) • [leetcode](https://leetcode.com/sapritanand) • [kaggle](https://kaggle.com/saprit) • [twitter](https://twitter.com/sapritanand) • [email](mailto:sapritanandjai@gmail.com)
